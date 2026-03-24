@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "biomejs.biome",
+    "esbenp.prettier-vscode",
+    "astro-build.astro-vscode",
+    "adrianwilczynski.alpine-js-intellisense",
+    "RisingStack.astro-alpinejs-syntax-highlight",
+    "antfu.unocss"
+  ]
+}

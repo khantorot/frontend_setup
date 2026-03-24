@@ -1,0 +1,38 @@
+{
+  "name": "astro",
+  "type": "module",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "prepare": "simple-git-hooks",
+    "clean": "rm -rf node_modules dist",
+    "fix": "biome check --apply src"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "npx lint-staged"
+  },
+  "lint-staged": {
+    "*.{astro,ts}": "pnpm run fix"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.5.10",
+    "astro": "^4.5.10",
+    "typescript": "^5.4.3"
+  },
+  "devDependencies": {
+    "@alpinejs/persist": "^3.13.7",
+    "@astrojs/alpinejs": "^0.4.0",
+    "@biomejs/biome": "1.6.3",
+    "@iconify/utils": "^2.1.22",
+    "@types/alpinejs": "^3.13.10",
+    "@unocss/reset": "^0.58.8",
+    "alpinejs": "^3.13.7",
+    "lint-staged": "^15.2.2",
+    "simple-git-hooks": "^2.11.1",
+    "unocss": "^0.58.8"
+  }
+}

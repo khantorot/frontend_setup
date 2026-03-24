@@ -1,0 +1,9 @@
+---
+interface Props {
+  classList?: string
+}
+
+const { classList } = Astro.props
+---
+
+<i-icon-astro class:list={[classList, 'w-140px h-140px']}></i-icon-astro>

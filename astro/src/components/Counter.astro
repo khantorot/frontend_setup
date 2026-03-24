@@ -1,0 +1,19 @@
+---
+interface Props {
+  initialCount?: number
+}
+
+const { initialCount = 0 } = Astro.props
+---
+
+<button
+  x-data={`{ count: $persist(${initialCount}) }`}
+  x-on:click="count++"
+  x-text="`counter: ${count}`"
+  u-min="w-100px"
+  u-p="5px"
+  u-bg="white"
+  u-c="black"
+  u-rounded="5px"
+>
+</button>

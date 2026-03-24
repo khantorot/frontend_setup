@@ -1,0 +1,18 @@
+.only-pc {
+  display: block;
+}
+
+.only-sp {
+  display: none;
+}
+
+/* breakpoints */
+@media (width <= 768px) {
+  .only-pc {
+    display: none;
+  }
+
+  .only-sp {
+    display: block;
+  }
+}

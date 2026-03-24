@@ -1,0 +1,8 @@
+/* common */
+@import url('./common/variables.css');
+@import url('./common/settings.css');
+@import url('./common/norm.css');
+@import url('./common/base.css');
+
+/* sample */
+@import url('./components/sample.css');
